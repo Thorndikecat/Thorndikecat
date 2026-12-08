@@ -2,7 +2,7 @@
 
 零散工具脚本、练习仓库与对外模板
 
-共 **4 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Atools)
+共 **4 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Atools&type=all)
 
 | 仓库 | 类型 | 语言 | 最近推送 | 说明 |
 |:--|:-:|:--|:--|:--|
