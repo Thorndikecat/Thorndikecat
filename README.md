@@ -20,13 +20,13 @@ Thorndikecat/
 
 | 文件夹 | 数量 | 说明 | 目录 | topic 过滤 |
 |:--|:-:|:--|:--|:--|
-| **01 Google Ultra 上车** | 9 | Google AI Ultra / Pro 试用与开通相关的 fork 与采集工具集 | [01-google-ultra/](01-google-ultra/) | [`google-ai`, `ultra`, `acquisition`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai) |
-| **02 AI Agent 与工具链** | 4 | 编码代理、模型代理网关、仿真与邮箱基础设施 | [02-ai-agent/](02-ai-agent/) | [`ai-agent`, `toolchain`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aai-agent) |
-| **03 逆向与本地运维** | 2 | Hook / 插桩框架与本机命令行环境治理 | [03-reverse-ops/](03-reverse-ops/) | [`reverse-engineering`, `devops`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Areverse-engineering) |
-| **04 自动化签到与微信** | 2 | 定时任务、签到脚本与微信侧工具 | [04-automation/](04-automation/) | [`automation`, `checkin`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aautomation) |
-| **05 ArchBridge 系列** | 3 | 自研架构桥接项目主仓、AIPlus 分支与静态演示站 | [05-archbridge/](05-archbridge/) | [`archbridge`, `self-built`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aarchbridge) |
-| **06 论文与科研项目** | 5 | 论文、实验与竞赛相关仓库 | [06-research/](06-research/) | [`research`, `paper`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch) |
-| **07 小工具与练习** | 4 | 零散工具脚本、练习仓库与对外模板 | [07-tools/](07-tools/) | [`tools`, `practice`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Atools) |
+| **01 Google Ultra 上车** | 9 | Google AI Ultra / Pro 试用与开通相关的 fork 与采集工具集 | [01-google-ultra/](01-google-ultra/) | [`google-ai`, `ultra`, `acquisition`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai&type=all) |
+| **02 AI Agent 与工具链** | 4 | 编码代理、模型代理网关、仿真与邮箱基础设施 | [02-ai-agent/](02-ai-agent/) | [`ai-agent`, `toolchain`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aai-agent&type=all) |
+| **03 逆向与本地运维** | 2 | Hook / 插桩框架与本机命令行环境治理 | [03-reverse-ops/](03-reverse-ops/) | [`reverse-engineering`, `devops`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Areverse-engineering&type=all) |
+| **04 自动化签到与微信** | 2 | 定时任务、签到脚本与微信侧工具 | [04-automation/](04-automation/) | [`automation`, `checkin`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aautomation&type=all) |
+| **05 ArchBridge 系列** | 3 | 自研架构桥接项目主仓、AIPlus 分支与静态演示站 | [05-archbridge/](05-archbridge/) | [`archbridge`, `self-built`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aarchbridge&type=all) |
+| **06 论文与科研项目** | 5 | 论文、实验与竞赛相关仓库 | [06-research/](06-research/) | [`research`, `paper`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch&type=all) |
+| **07 小工具与练习** | 4 | 零散工具脚本、练习仓库与对外模板 | [07-tools/](07-tools/) | [`tools`, `practice`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Atools&type=all) |
 
 ---
 
@@ -116,7 +116,7 @@ Thorndikecat/
 
 1. **看全貌** → 本页表格
 2. **按类翻** → 点 `文件夹/` 进入子目录，里面是该类的仓库清单
-3. **按类筛** → 仓库列表页加 topic 过滤，例如 [`topic:google-ai`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai)、[`topic:research`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch)
+3. **按类筛** → 仓库列表页加 topic 过滤，例如 [`topic:google-ai`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai&type=all)、[`topic:research`](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch&type=all)
 4. **刷新目录** → 新增仓库后重跑 `_scan/gen_index.py`（依 `_scan/groups_plan.json` 分组）
 
 > 分组定义在 `groups_plan.json`：改这个文件里的 `repos` 列表，再跑一次脚本，本页与 7 个子目录会同步更新。
