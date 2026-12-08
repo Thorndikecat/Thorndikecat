@@ -2,7 +2,7 @@
 
 定时任务、签到脚本与微信侧工具
 
-共 **2 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aautomation)
+共 **2 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aautomation&type=all)
 
 | 仓库 | 类型 | 语言 | 最近推送 | 说明 |
 |:--|:-:|:--|:--|:--|
