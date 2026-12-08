@@ -2,7 +2,7 @@
 
 自研架构桥接项目主仓、AIPlus 分支与静态演示站
 
-共 **3 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aarchbridge)
+共 **3 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aarchbridge&type=all)
 
 | 仓库 | 类型 | 语言 | 最近推送 | 说明 |
 |:--|:-:|:--|:--|:--|
