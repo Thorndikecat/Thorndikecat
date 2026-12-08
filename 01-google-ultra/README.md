@@ -2,7 +2,7 @@
 
 Google AI Ultra / Pro 试用与开通相关的 fork 与采集工具集
 
-共 **9 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai)
+共 **9 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Agoogle-ai&type=all)
 
 | 仓库 | 类型 | 语言 | 最近推送 | 说明 |
 |:--|:-:|:--|:--|:--|
