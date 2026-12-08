@@ -2,7 +2,7 @@
 
 论文、实验与竞赛相关仓库
 
-共 **5 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch)
+共 **5 个仓库** · [← 返回总目录](../README.md) · [topic 过滤视图](https://github.com/Thorndikecat?tab=repositories&q=topic%3Aresearch&type=all)
 
 | 仓库 | 类型 | 语言 | 最近推送 | 说明 |
 |:--|:-:|:--|:--|:--|
